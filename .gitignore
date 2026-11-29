@@ -1,0 +1,26 @@
+# Java compiled output
+*.class
+bin/
+out/
+build/
+target/
+
+# IDE and editor files
+.idea/
+*.iml
+.project
+.classpath
+.settings/
+.metadata/
+.vscode/*.log
+.vscode/.history/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and JVM crash reports
+*.tmp
+*.swp
+hs_err_pid*
